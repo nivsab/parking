@@ -3,7 +3,7 @@ from parking import fee
 
 
 def test_a_short_stop_is_free():
-    assert fee(15) == 10
+    assert fee(15) == 0
 
 
 def test_a_started_hour_is_paid():
